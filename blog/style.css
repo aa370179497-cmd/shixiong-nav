@@ -25,6 +25,11 @@ footer a{color:var(--accent);text-decoration:none}
 .video{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:24px 0;background:var(--card)}
 .video .vlabel{color:var(--accent);font-size:13px;letter-spacing:.1em}
 .video a{color:inherit;font-weight:600;text-decoration:none}
+.video .vtitle{font-size:14px;font-weight:600;margin:6px 0 12px}
+.embed{position:relative;width:100%;overflow:hidden;border-radius:8px;background:#000}
+.embed-16x9{aspect-ratio:16/9}
+.embed-9x16{aspect-ratio:9/16;max-width:360px;margin:0 auto}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 figure{margin:24px 0}figure img{max-width:100%;border-radius:10px;border:1px solid var(--line)}
 figcaption{color:var(--muted);font-size:13px;text-align:center;margin-top:8px}
 .feedback{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;color:#3c4048;font-size:15px}
