@@ -105,3 +105,7 @@ body{background:radial-gradient(820px 480px at 10% -4%,rgba(201,164,92,.24),tran
 
 /* 半半版深色字色：暖白/灰黄/黄铜，背景不动 */
 @media(prefers-color-scheme:dark){:root{--ink:#f2efe8;--muted:#b9b3a4;--accent:#c9a45c}.post p,.p-bio,.feedback{color:#d8d2c4}}
+
+/* 半半版定版：恒定深色，不随系统切换 */
+:root{color-scheme:dark;--bg:#17191d;--ink:#f2efe8;--muted:#b9b3a4;--line:rgba(255,255,255,.13);--card:rgba(30,33,38,.62);--accent:#c9a45c}
+.post p,.p-bio,.feedback{color:#d8d2c4}
