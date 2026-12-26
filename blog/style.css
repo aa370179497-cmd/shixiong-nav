@@ -102,3 +102,5 @@ body{background:radial-gradient(820px 480px at 10% -4%,rgba(201,164,92,.24),tran
 .post,.platform{box-shadow:0 8px 32px rgba(94,74,38,.12),inset 0 1px 0 rgba(255,255,255,.85)}
 .scenery-band .sb-en{color:#c9a45c}
 @media(prefers-color-scheme:dark){:root{--bg:#17191d;--ink:#e8e6e0;--muted:#b3aa97;--line:rgba(255,255,255,.13);--card:rgba(30,33,38,.62);--accent:#c9a45c}}
+
+@media(prefers-color-scheme:dark){:root{--bg:#1c1812;--ink:#ecd9a8;--muted:#cbb98f;--line:rgba(236,217,168,.18);--card:rgba(52,44,32,.62);--accent:#d9b96a}}
