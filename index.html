@@ -13,7 +13,7 @@
     <title>拾雄导航 · shixiong Nav</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet" />
     <style>
       :root {
         color-scheme: light dark;
@@ -291,6 +291,23 @@
       .sb-card .t{font-family:"Noto Serif SC",Georgia,serif;font-size:17px;font-weight:600}
       .sb-card .d{font-size:13px;color:#b9b3a4;margin-top:6px;line-height:1.6}
       .sb-card .e{font-size:11px;letter-spacing:.14em;color:#c9a45c;margin-top:8px}
+
+/* ===== 半半版：A+C 纸上黄铜打底 + ios 弹簧/悬浮/玻璃 ===== */
+:root{--bg:#f7f3ea;--surface:rgba(255,253,248,.66);--surface-2:rgba(239,232,216,.55);
+--ink:#26221b;--ink-2:#6f6757;--ink-3:#a3987f;--line:rgba(227,217,196,.85);--accent:#8a6d3b;
+--shadow:0 8px 32px rgba(94,74,38,.12),inset 0 1px 0 rgba(255,255,255,.85);
+--shadow-lg:0 18px 48px rgba(94,74,38,.18),inset 0 1px 0 rgba(255,255,255,.9)}
+@media(prefers-color-scheme:dark){:root{--bg:#17191d;--surface:rgba(30,33,38,.62);
+--surface-2:rgba(255,255,255,.07);--ink:#e8e6e0;--ink-2:#b3aa97;--ink-3:#7d7666;
+--line:rgba(255,255,255,.13);--accent:#c9a45c}}
+body{background:radial-gradient(900px 520px at 12% -6%,rgba(201,164,92,.26),transparent 60%),
+radial-gradient(820px 520px at 92% 4%,rgba(138,109,59,.18),transparent 60%),
+radial-gradient(760px 620px at 55% 108%,rgba(120,140,110,.16),transparent 62%),var(--bg);background-attachment:fixed}
+.hero h1,.sec-label h2,.scenery-band h2,.sb-card .t{font-family:"Noto Serif SC",Georgia,serif;letter-spacing:.01em}
+.brand .mark{background:linear-gradient(160deg,#3a332a,#26221b);color:#e8e0cc}
+.search-go{background:var(--accent);box-shadow:0 6px 18px rgba(138,109,59,.35),inset 0 1px 0 rgba(255,255,255,.4)}
+.scenery-band .en,.sb-card .e{color:#c9a45c}
+.cat-card,.item-card{border-radius:22px}
 /* ===== 苹果风模块版 · Liquid Glass / iOS 过渡感 ===== */
 :root{--bg:#eef2f5;--surface:rgba(255,255,255,.62);--surface-2:rgba(255,255,255,.45);
 --ink:#101418;--ink-2:#4c5866;--ink-3:#8b98a5;--line:rgba(255,255,255,.65);--accent:#0071e3;
