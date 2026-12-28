@@ -102,10 +102,3 @@ body{background:radial-gradient(820px 480px at 10% -4%,rgba(201,164,92,.24),tran
 .post,.platform{box-shadow:0 8px 32px rgba(94,74,38,.12),inset 0 1px 0 rgba(255,255,255,.85)}
 .scenery-band .sb-en{color:#c9a45c}
 @media(prefers-color-scheme:dark){:root{--bg:#17191d;--ink:#e8e6e0;--muted:#b3aa97;--line:rgba(255,255,255,.13);--card:rgba(30,33,38,.62);--accent:#c9a45c}}
-
-/* 半半版深色字色：暖白/灰黄/黄铜，背景不动 */
-@media(prefers-color-scheme:dark){:root{--ink:#f2efe8;--muted:#b9b3a4;--accent:#c9a45c}.post p,.p-bio,.feedback{color:#d8d2c4}}
-
-/* 半半版定版：恒定深色，不随系统切换 */
-:root{color-scheme:dark;--bg:#17191d;--ink:#f2efe8;--muted:#b9b3a4;--line:rgba(255,255,255,.13);--card:rgba(30,33,38,.62);--accent:#c9a45c}
-.post p,.p-bio,.feedback{color:#d8d2c4}
