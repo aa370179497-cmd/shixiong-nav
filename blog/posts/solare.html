@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solare 免费服务器教程：Sun 攒取、升级配置与法兰克福机器实测 | Solare Free VPS Guide · shixiong手记</title>
+<meta name="description" content="Solare 免费 VPS 教程：Sun 怎么攒、怎么升级配置，法兰克福 1核5G 机器规格，sing-box Hy2+Reality 部署要点与三网实测。Solare free VPS guide: earning Sun, upgrading specs, Frankfurt setup and carrier tests.">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAFIklEQVR4nO1Wa2xURRQ+Z+7c2bu73d22SykFDJYi2IaHSrFYIFgjwQqhEmNBwAeC/qDhoaRCEWJSFYw/8BkTAoiAITQQqhA1TVQETAgxGtFIeFiBUlrb0m13ly27987M8Ufb7bYF/UWiCV/unztz5rzmO+cM+vIWw+0Eu63a7xj4TxjgA/4REfHmokQAQMlNTYMPYq+kpt5dniIBiBiPO0rrm/vCmSZTaejW4xFJJYCIUqqE7QCAJrKEaZqciPoMIIJSFE8kxuTm+NOs7rU+34EQsb0jloatPjcoDVLhmauCMyIARHQcmZmeljsqW2stTH6psa21rZNzTkQ8GT4C7Hy3onxesRB8QJKkUtzg7+/6/njtltrKWCiiA15atj1n9zF/hk9KjUrR/m2vTC/KB4C29khR6bpkdAwADINdj3aVlU55rvxhtyUMNhDCNBnD7Az++VH//pP+gEddj+stC1ryhtkJyaPt4XUrn5helG87EgAqqrZf/LPZskRfihCRlM6/Z6TSmjQ1tXRcvNzCTSPphdKKM+P3cw3cg+v3DynKi2Z6neyAvXVJW9nmoSUl929Y/aTjKGHyvQePHzh0IhD0S6kGXjIRGIwBg70Hj23c9KknKyClBujjCgJ4MsTlVlZVM3RfRWN7lM8rCj9VTLlTFlguU0rV2HRt7eu7rDSPTmFYXx0k1xxHQVe8qythp35xxzAM0hhIUzUn/Xt/SM8KONGI/mB5+HDtgdNnmzg3VlTtaGsLu1ycUnjYFwFDICIimPlQQeXGJW6vpZRGRCIiotb2yOG6HyORLiG4W6gNNVklBdEhafFhmfha6bnK6n0L50468uUpf6ZPSpVaSn0GYjcSiJiw7ZJp40umjYdBWFhWPGfRZk0gTN0U4qt3Z9VWXunshCWz7BP1R5etOp0R9DhS92Sj1wQDAK216XbVHf3lRjxhucRg1VqTUvqR6RPycofF4zYB83mc7y6M/OTb9PQMHYuytxe13DtaxeIMEQAwpYSAd5/3uMVvZxpmlG2aObVACLM3RAQARFjz0tysoF9pbVkCGYvF7MJJuTveXbVweXXx2FO52cwr5HvPNM55525EndJNUlKkNbk94tczDT/9XA8IQLrHEU1gGM+Wz8wK+oGAAEBrkxtbq5eOHzd8zcqllXuuHqlqjEbZ7MLwilmhD78KBvxSKQZI/VmEYDsKESyvy/K4LK/b5XFZbkt4LI/XYsgAgIC4wZxQtGr1/OLCcbYjl5cXnQ1P2Pa1z5eu4zH25tPNBaMSXXFmMOoXgcFYNBJbMH9GxbJSpbTBGGAKbRFG5ASJiBtGZ6Rr4tT8qpXzbUcKk+/c980f5y9Ud4567IHzwzMTfuF89PzVR98aTaD6GUBEJeVdI4LFheMG33ASneFYKBStq9lomhwALl1pfbX6M6/XaAoZL+8Zfmh9fSLGSh5sX/O4b+sXQzPSHakwJUWACVtqTbYjdX8orZXSzS0dL679uOKF2ZMn5kmlHEdWVG0PdUQMLvwep/ZUYGdd0OWzVRe+sbhh8thYLM4YAgCgL28xIiipg5m+7Kx0AurHsm4KEDX9FWpp7Sy8L09pYgwTCed8fZMQpibqpoLgNCYnQQoNU18Lm80hk3MiAux5FyFIqRxHwS0gTC4Evx6L98SL6O7tl91U1hriDgMAIjA5iZ55k6xkApNzYQ6coEkQgVLa63Ylw0vtaETAELwu3asMbjIyuxvRP0MTwS1kUpWm4v//bLlj4F/xNzjSjRLx2jxrAAAAAElFTkSuQmCC">
+<link rel="stylesheet" href="../style.css?v=half5">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="site"><a href="../">shixiong手记</a></div>
+  <div class="tagline">脚踏实地，心安理得。一块一块垒基石。</div>
+  <nav><a href="../../">拾雄导航</a><a href="../">手记</a></nav>
+</header>
+<main>
+<article>
+  <p class="backrow"><a class="backbtn" href="../index.html">← 返回博客首页</a></p>
+  <h1>Solare 免费服务器教程：Sun 攒取、升级配置与法兰克福机器实测<br>Solare Free VPS Guide: Earning Sun, Upgrading Specs &amp; a Frankfurt Server in Practice</h1>
+  <div class="meta">2026-12-30 · 教程 / Tutorial</div>
+
+  <p>上期视频里咱们还在攒 Sun，这篇是补更：机器真拿下来了，法兰克福节点已经跑起来。先把上期视频放这儿，新补更视频录好后会换上。</p>
+  <p>In the last video we were still saving up Sun. This is the follow-up: the server is actually ours now, running in Frankfurt. The previous video is embedded below; the new follow-up video will replace it once recorded.</p>
+
+  <div class="video"><div class="vlabel">▶ 上期视频 / PREVIOUS VIDEO</div>
+  <div class="vtitle">Solare 免费服务器怎么领？129 Sun 实测创建全流程</div>
+  <div class="embed embed-16x9"><iframe src="https://www.youtube.com/embed/Cn1LtjED4CU" title="Solare 免费服务器怎么领？129 Sun 实测创建全流程" allowfullscreen loading="lazy"></iframe></div></div>
+
+  <h2>Solare 是什么 / What is Solare?</h2>
+  <p>Solare 是一个用积分 Sun 换免费 VPS 的平台：注册、签到、邀请好友都能攒 Sun，攒够门槛就能开通一台真 KVM 服务器。不是试用几天的噱头，是能长期自用的机器；但免费机有免费机的规矩，平台可删、配置有限，心里先有数。</p>
+  <p>Solare lets you trade points called Sun for a free VPS. You earn Sun by signing up, checking in and inviting friends; reach the threshold and you can provision a real KVM server. It is not a short trial gimmick — but a free server comes with free-server rules: the platform may reclaim it, and specs are modest.</p>
+
+  <h2>Sun 怎么攒、怎么升级配置 / Earning Sun and upgrading your specs</h2>
+  <p>Sun 的来路就三条：每天签到、邀请好友注册、平台活动。别小看每天那点，攒着就是升级券——Sun 不光能开通机器，还能往上升级配置，内存、硬盘都能加。机器先开通跑起来，Sun 继续攒，配置慢慢往上抬，这才是长久用法。</p>
+  <p>Sun comes from three places: daily check-ins, inviting friends, and platform events. Do not dismiss the daily trickle — Sun not only provisions a server, it also upgrades it: more memory, more disk. Provision first, keep earning, and raise the specs over time. That is the long game.</p>
+  <p>注册走咱们的邀请链接，你我都得 Sun：<a href="https://me.solare.cc/r/8reug2k9">me.solare.cc/r/8reug2k9</a></p>
+  <p>Sign up with our invite link and we both earn Sun: <a href="https://me.solare.cc/r/8reug2k9">me.solare.cc/r/8reug2k9</a></p>
+
+  <h2>法兰克福机器规格 / The Frankfurt server</h2>
+  <p>这台是 2026-12-29 领取的法兰克福机器：Debian 13，1 核、5G 内存、25G 硬盘，机房在 Oracle 的法兰克福区域。跑 sing-box 和日常服务绰绰有余。注意只有平台分配的端口能通，部署时端口要按分配的来，别自己乱开。</p>
+  <p>Claimed on 2026-12-29 in Frankfurt: Debian 13, 1 vCPU, 5 GB RAM, 25 GB disk, hosted in Oracle's Frankfurt region. Plenty for sing-box and everyday services. Note that only platform-allocated ports are reachable — use the allocated port, do not open random ones.</p>
+
+  <h2>sing-box Hy2 + Reality 部署要点 / sing-box Hy2 + Reality setup notes</h2>
+  <p>部署照咱们 sing-box 教程的骨架走：官方渠道安装、自己生成密钥、配置文件检查通过再启动、systemd 开机自启。这台机器上 Hy2 做主力、Reality 做备份，两个协议共用平台分配的端口；SSH 面板也已实机验证能管机器。具体配置骨架看站内 sing-box 教程，密钥、IP、端口这些敏感信息一律自己生成、自己保管，不进画面、不进文章。</p>
+  <p>Follow the skeleton in our sing-box tutorial: install from official channels, generate your own keys, validate the config before starting, enable it in systemd. On this server Hy2 is the main protocol and Reality the backup, sharing the platform-allocated port; the SSH panel is verified working on the real machine. See the sing-box tutorial on this blog for the config skeleton. Keys, IPs and ports are yours to generate and guard — they never appear on screen or in this article.</p>
+  <p>站内教程：<a href="sing-box.html">sing-box VPS 部署教程</a></p>
+
+  <h2>三网实测 / Carrier tests</h2>
+  <p>实测结果：联通 5G 下 Hy2 约 147ms，电信、移动正常连通。咱们不测速吹牛，能稳定连通、日常够用，就是实话。你的网络和地区不同，延迟会有出入，自己的网速自己测。</p>
+  <p>Measured results: about 147 ms on China Unicom 5G via Hy2, with China Telecom and China Mobile connecting normally. No speed-test bragging — stable connectivity that covers daily use is the honest claim. Your mileage will vary by carrier and region; test on your own network.</p>
+
+  <h2>规矩先说清 / The rules, upfront</h2>
+  <p>免费机只自用，不开公开代理、不转售、不刷流量。平台说删就删，重要数据别只放这一台。守规矩，机器才能长久；把免费资源用烂了，最后谁都没得用。</p>
+  <p>Free servers are for personal use only: no public proxies, no reselling, no traffic abuse. The platform can delete the machine, so never keep your only copy of important data on it. Respect the rules and the resource lasts — abuse it and it disappears for everyone.</p>
+
+  <h2>直达链接 / Links</h2>
+  <p>Solare 邀请注册：<a href="https://me.solare.cc/r/8reug2k9">me.solare.cc/r/8reug2k9</a><br>
+  拾雄导航：<a href="https://shixiong.kdns.fr">shixiong.kdns.fr</a><br>
+  上期视频：<a href="https://youtu.be/Cn1LtjED4CU">youtu.be/Cn1LtjED4CU</a></p>
+  <p>说再见只为再次相见。/ We say goodbye only to meet again.</p>
+
+  <p class="backrow backrow-foot"><a class="backbtn" href="../index.html">← 返回博客首页</a></p>
+  <section class="comments"><h2>留言 / Comments</h2>
+    <script src="https://giscus.app/client.js" data-repo="shixiong-works/shixiong-blog" data-repo-id="R_kgDOWS73GA" data-category="Announcements" data-category-id="DIC_kwDOWS73GM4DNdqq" data-mapping="pathname" data-strict="0" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="bottom" data-theme="preferred_color_scheme" data-lang="zh-CN" crossorigin="anonymous" async></script>
+  </section>
+</article>
+</main>
+<footer>shixiong手记 · <a href="../../">拾雄导航</a><br>说再见只为再次相见</footer>
+</div>
+</body>
+</html>
